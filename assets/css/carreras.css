@@ -1,0 +1,121 @@
+/* 1. ESTILOS GENERALES Y MENÚ (Identidad del IPF)*/
+h1, h2 {
+    font-weight: 700;
+    text-align: center;
+    color: #054d11;
+}
+
+/* Contenedor de la barra en verde */
+nav.custom-nav {
+    background-color: #17ac30 !important; /* Verde del Politécnico */
+    width: 100%;
+    margin-bottom: 2rem;
+    padding: 5px 0;
+}
+
+/* Lista del menú centrada */
+.nav-list {
+    display: flex;     
+    justify-content: center;  
+    list-style: none;  
+    padding: 0;
+    margin: 0;
+}
+
+/* Los enlaces de texto en NEGRO */
+.nav-list .nav-item .nav-link {
+    margin: 10px 20px; 
+    display: block;
+    color: #000000 !important; /* Texto completamente Negro */
+    font-weight: 600; /* Un poquito más grueso para mejor legibilidad */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    padding-bottom: 5px;
+    background: none !important;
+}
+
+/* Efecto al pasar el mouse y pestaña activa */
+.nav-list .nav-item .nav-link:hover,
+.nav-list .nav-item .nav-link.active {
+    color: #ffffff !important; /* Cambia a blanco al pasar el mouse o estar activo */
+    border-bottom: 3px solid #ffffff; /* Línea inferior blanca */
+}
+
+/*2. DISEÑO DE TARJETAS Y ANIMACIONES AL DESLIZAR*/
+
+/* Tarjetas Principales de las Carreras */
+.dynamic-card {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #ffffff;
+    border: 1px solid rgba(5, 77, 17, 0.1);
+    
+    /* Animación inicial de aparición (deslizamiento hacia arriba) */
+    animation: fadeInUp 0.6s ease-out both;
+}
+
+/* Retrasos de animación para que aparezcan escalonadas al cargar/deslizar */
+.row .col-12:nth-child(1) .dynamic-card { animation-delay: 0.1s; }
+.row .col-12:nth-child(2) .dynamic-card { animation-delay: 0.3s; }
+.row .col-12:nth-child(3) .dynamic-card { animation-delay: 0.5s; }
+
+/* Efecto Hover en las tarjetas */
+.dynamic-card:hover {
+    box-shadow: 0 8px 24px rgba(5, 77, 17, 0.15) !important;
+}
+
+/* 3. ESTILIZACIÓN DE LOS ACORDEONES DESPLEGABLES (Bootstrap) */
+
+.accordion-button {
+    background-color: #f8f9fa;
+    color: #054d11 !important;
+    font-size: 0.95rem;
+    transition: background-color 0.2s ease;
+}
+
+/* Quita el color azul por defecto de Bootstrap al hacer clic */
+.accordion-button:focus {
+    border-color: #17ac30;
+    box-shadow: 0 0 0 0.25rem rgba(23, 172, 48, 0.25);
+}
+
+/* Cuando el acordeón está abierto */
+.accordion-button:not(.collapsed) {
+    background-color: rgba(23, 172, 48, 0.08);
+    color: #054d11 !important;
+}
+
+.accordion-body h6 {
+    color: #054d11;
+    border-left: 3px solid #17ac30;
+    padding-left: 8px;
+    margin-top: 5px;
+}
+
+/* Badges de los cuatrimestres */
+.badge.bg-success {
+    background-color: #17ac30 !important;
+    font-size: 0.85rem;
+    padding: 6px 12px;
+}
+
+/* Keyframes para el efecto de deslizamiento suave hacia arriba */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 30px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+/*  4. PIE DE PÁGINA*/
+footer {
+    color: #054d11;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}

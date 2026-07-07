@@ -1,0 +1,86 @@
+/* 1. ESTILOS GENERALES Y MENÚ (Identidad del IPF) */
+h1, h2 {
+    font-weight: 700;
+    text-align: center;
+    color: #054d11;
+}
+
+/* Contenedor de la barra en verde */
+nav.custom-nav {
+    background-color: #17ac30 !important; /* Verde del Politécnico */
+    width: 100%;
+    margin-bottom: 2rem;
+    padding: 5px 0;
+}
+
+/* Lista del menú centrada */
+.nav-list {
+    display: flex;     
+    justify-content: center;  
+    list-style: none;  
+    padding: 0;
+    margin: 0;
+}
+
+/* Los enlaces de texto en NEGRO */
+.nav-list .nav-item .nav-link {
+    margin: 10px 20px; 
+    display: block;
+    color: #000000 !important; /* Texto completamente Negro */
+    font-weight: 600; /* Un poquito más grueso para mejor legibilidad */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    padding-bottom: 5px;
+    background: none !important;
+}
+
+/* Efecto al pasar el mouse y pestaña activa */
+.nav-list .nav-item .nav-link:hover,
+.nav-list .nav-item .nav-link.active {
+    color: #ffffff !important; /* Cambia a blanco al pasar el mouse o estar activo */
+    border-bottom: 3px solid #ffffff; /* Línea inferior blanca */
+}
+
+/*2. SECCIÓN DE CONTACTO (Formulario y Mapa) */
+
+/* Estilo para las etiquetas del formulario */
+.form-label {
+    color: #054d11;
+    font-weight: 600;
+}
+
+/* Bordes de los campos de texto al hacer foco */
+.form-control:focus {
+    border-color: #17ac30;
+    box-shadow: 0 0 0 0.25rem rgba(23, 172, 48, 0.25);
+}
+
+/* Botón de Enviar Personalizado */
+.btn-success {
+    background-color: #17ac30 !important;
+    border-color: #17ac30 !important;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #054d11 !important;
+    border-color: #054d11 !important;
+}
+
+/* Contenedor del Mapa */
+.map-container {
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/*3. PIE DE PÁGINA */
+footer {
+    color: #054d11;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}

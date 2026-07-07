@@ -1,0 +1,98 @@
+/*1. ESTILOS GENERALES Y MENÚ (Identidad del IPF) */
+h1, h2 {
+    font-weight: 700;
+    text-align: center;
+    color: #054d11;
+}
+
+/* Contenedor de la barra en verde */
+nav.custom-nav {
+    background-color: #17ac30 !important; /* Verde del Politécnico */
+    width: 100%;
+    margin-bottom: 2rem;
+    padding: 5px 0;
+}
+
+/* Lista del menú centrada */
+.nav-list {
+    display: flex;     
+    justify-content: center;  
+    list-style: none;  
+    padding: 0;
+    margin: 0;
+}
+
+/* Los enlaces de texto en NEGRO */
+.nav-list .nav-item .nav-link {
+    margin: 10px 20px; 
+    display: block;
+    color: #000000 !important; /* Texto completamente Negro */
+    font-weight: 600; /* Un poquito más grueso para mejor legibilidad */
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border-bottom: 3px solid transparent;
+    padding-bottom: 5px;
+    background: none !important;
+}
+
+/* Efecto al pasar el mouse y pestaña activa */
+.nav-list .nav-item .nav-link:hover,
+.nav-list .nav-item .nav-link.active {
+    color: #ffffff !important; /* Cambia a blanco al pasar el mouse o estar activo */
+    border-bottom: 3px solid #ffffff; /* Línea inferior blanca */
+}
+
+/* 2. SECCIÓN PRINPAL / BIENVENIDA (Hero Section)*/
+.hero-section {
+    background-color: rgba(23, 172, 48, 0.05); /* Un fondo verde súper sutil */
+    border-radius: 12px;
+    padding: 3rem 2rem;
+    margin-bottom: 3rem;
+    border-left: 5px solid #17ac30;
+}
+
+.hero-section h3 {
+    color: #054d11;
+    font-weight: 700;
+}
+
+/*3. TARJETAS DE ACCESO RÁPIDO (Destacados de Inicio)*/
+.feature-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* Títulos de las secciones destacadas */
+.feature-card h4 {
+    color: #054d11;
+    font-weight: 600;
+}
+
+/* Efecto interactivo en las tarjetas de inicio */
+.feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(5, 77, 17, 0.12) !important;
+}
+
+/* Botones de acción en el inicio */
+.btn-outline-primary {
+    color: #17ac30;
+    border-color: #17ac30;
+    font-weight: 600;
+}
+
+.btn-outline-primary:hover {
+    background-color: #17ac30;
+    border-color: #17ac30;
+    color: #ffffff;
+}
+
+/* 4. PIE DE PÁGINA */
+footer {
+    color: #054d11;
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
